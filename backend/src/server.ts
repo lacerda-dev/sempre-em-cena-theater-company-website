@@ -15,7 +15,7 @@ app.use(express.json());
 
 // GET Server
 app.get("/", (req, res) => {
-  res.send("Servidor Express funcionando!");
+  res.send("Servidor funcionando!");
 });
 
 // GET todos os albuns
