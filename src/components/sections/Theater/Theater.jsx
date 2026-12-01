@@ -1,6 +1,6 @@
 import React from "react";
 import "./Theater.css";
-import image from "../../../assets/images/image-hero-desktop2.png";
+import image from "../../../assets/images/image-theater3.png";
 
 export const Theater = () => {
   return (

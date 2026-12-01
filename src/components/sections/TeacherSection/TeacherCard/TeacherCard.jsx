@@ -2,6 +2,11 @@ import React from "react";
 import "./TeacherCard.css";
 
 export const TeacherCard = ({ teacher, reverse }) => {
+  function calculateExperience(startYear) {
+    const currentYear = new Date().getFullYear();
+
+    return currentYear - startYear;
+  }
   return (
     <article className={`teacher-card ${reverse ? "reverse" : ""}`}>
       <div className="teacher-image-container">
@@ -12,7 +17,7 @@ export const TeacherCard = ({ teacher, reverse }) => {
 
       <div className="teacher-content">
         <span className="teacher-experience">
-          {teacher.experience}+ anos de experiência
+          {calculateExperience(teacher.startYear)}+ anos de experiência
         </span>
 
         <h3>{teacher.name}</h3>

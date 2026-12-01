@@ -116,7 +116,7 @@
   }
 
   .theater-image {
-    width: min(800px, 75vw);
+    width: min(700px, 75vw);
     transform: translateX(-80px) rotate(-2deg);
   }
 }
