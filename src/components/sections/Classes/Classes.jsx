@@ -12,7 +12,7 @@ export const Classes = () => {
 
       <span className="classes-divider"></span>
 
-      <h2 className="classes-subtitle">Encontre a turma ideal para você.</h2>
+      <h2 className="classes-subtitle">Encontre a turma ideal para você</h2>
 
       <div className="classes-list">
         {classesData.map((classItem) => (

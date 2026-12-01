@@ -17,7 +17,7 @@ export const CTA = () => {
       <div className="cta-background-word">COMECE</div>
 
       <div className="cta-content">
-        <h2 className="cta-title">Venha viver essa experiência.</h2>
+        <h2 className="cta-title">Venha viver essa experiência</h2>
 
         <p className="cta-text">
           Entre em contato com a CIA Sempre em Cena e descubra como o teatro

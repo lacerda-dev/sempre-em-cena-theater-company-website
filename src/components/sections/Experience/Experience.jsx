@@ -52,7 +52,7 @@ export const Experience = () => {
 
         <div className="experience-content">
           <h2 className="experience-subtitle">
-            Muito além do palco.
+            Muito além do palco
           </h2>
 
           <p className="experience-text">

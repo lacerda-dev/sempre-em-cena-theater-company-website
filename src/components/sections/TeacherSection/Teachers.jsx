@@ -16,7 +16,7 @@ export const Teachers = () => {
 
       <h2 className="teacher-subtitle">
         Pessoas que transformam talento em confiança, criatividade e crescimento
-        através do teatro.
+        através do teatro
       </h2>
 
       <div className="teacher-list">
