@@ -15,7 +15,7 @@ export const teachers = [
     image: luani,
     name: "Luani",
     role: "Professora de Teatro e Intérprete de Libras",
-    experience: experienceYears(2021),
+    experience: experienceYears(2019),
     bio: "Une o teatro e a Libras para criar experiências acolhedoras e inclusivas, acreditando que a arte deve ser um espaço onde todos possam se expressar, aprender e pertencer.",
   },
 ];
