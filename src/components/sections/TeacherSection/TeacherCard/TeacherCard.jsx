@@ -2,6 +2,7 @@ import React from "react";
 import "./TeacherCard.css";
 
 export const TeacherCard = ({ teacher, reverse }) => {
+  
   return (
     <article className={`teacher-card ${reverse ? "reverse" : ""}`}>
       <div className="teacher-image-container">

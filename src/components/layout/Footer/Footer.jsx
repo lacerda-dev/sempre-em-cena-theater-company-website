@@ -54,8 +54,6 @@ export const Footer = () => {
           >
             Trabalhe Conosco
           </a>
-
-          <HashLink to='/admin'>Área Administrativa</HashLink>
         </div>
 
         <div className="footer-bottom">

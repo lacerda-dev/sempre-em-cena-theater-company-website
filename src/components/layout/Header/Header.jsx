@@ -44,11 +44,6 @@ export const Header = () => {
             </HashLink>
           </li>
           <li>
-            <Link to="/gallery" onClick={closeMenu}>
-              Galeria
-            </Link>
-          </li>
-          <li>
             <HashLink to="/#teachers" onClick={closeMenu}>
               Professores
             </HashLink>
